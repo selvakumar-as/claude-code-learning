@@ -1,2 +1,2 @@
-# claude-code-learning
-My learning repo for Claude
+# Azure-solution-scenarios
+My learning repo for Azure Solutions
