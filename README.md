@@ -4,9 +4,8 @@ My learning repo for Azure Solutions
 
 ## Entra Connect Cloud Sync
 
-![Entra Connect Cloud Sync](./entra-adds-cloud-sync.png)
+![Entra Connect Cloud Sync](./entra-hybrid-scenarios/entra-adds-cloud-sync.png)
 
 ## Entra Connect Sync
 
-![Entra Connect Sync](./entra-adds-connect-sync.png)
-    
+![Entra Connect Sync](./entra-hybrid-scenarios/entra-adds-connect-sync.png)
